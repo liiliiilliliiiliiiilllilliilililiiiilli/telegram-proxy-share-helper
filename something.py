@@ -1,4 +1,4 @@
-# Программа для помощи в публикации Telegram прокси
+# Программа для помощи в публикации моих Telegram прокси
 
 from urllib.parse import urlparse, parse_qs
 
