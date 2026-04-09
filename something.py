@@ -40,14 +40,16 @@ def create_text_button (link):
 
 
 
-print ()
-link = input ('Введите ссылку на Telegram прокси (формат https://...): ')
-print ()
-print ('---------------')
-print ()
-print (create_text_publication (link))
-print ()
-print ('---------------')
-print ()
-print (create_text_button (link))
-print ()
+while True:
+
+	print ()
+	link = input ('Введите ссылку на Telegram прокси (формат https://...): ')
+	print ()
+	print ('---------------')
+	print ()
+	print (create_text_publication (link))
+	print ()
+	print ('---------------')
+	print ()
+	print (create_text_button (link))
+	print ()
